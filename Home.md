@@ -14,11 +14,11 @@
 * @Service
 * @Repository
 
-Spring Boot Annotations
+**Spring Boot Annotations**
 * @EnableAutoConfiguration
 * @SpringBootApplication
 
-Spring MVC and Rest Annotations
+**Spring MVC and Rest Annotations**
 * @Controller
 * @RequestMapping
 * @GetMapping
