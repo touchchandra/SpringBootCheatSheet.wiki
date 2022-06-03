@@ -1,5 +1,4 @@
 **Core Spring Framework Annotations**
-
 * @Required
 * @Autowired
 * @Configuration
@@ -10,18 +9,16 @@
 * @Value
 
 **Spring Framework StereoType Annotations**
-
 * @Component
 * @Controller
 * @Service
 * @Repository
 
 Spring Boot Annotations
-
 * @EnableAutoConfiguration
 * @SpringBootApplication
-Spring MVC and Rest Annotations
 
+Spring MVC and Rest Annotations
 * @Controller
 * @RequestMapping
 * @GetMapping
@@ -40,7 +37,6 @@ Spring MVC and Rest Annotations
 * @CrossOriginCore 
 
 **Spring Framework Annotations**
-
 * @Required
 * @Autowired
 * @Configuration
@@ -51,7 +47,6 @@ Spring MVC and Rest Annotations
 * @Value
 
 **Spring Framework StereoType Annotations**
-
 * @Component
 * @Controller
 * @Service
