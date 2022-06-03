@@ -35,3 +35,10 @@
 * @RequestAttribute
 * @CookieValue
 * @CrossOriginCore 
+
+**Spring JPA**
+
+**Spring Boot Testing**
+
+**Kafka**
+
