@@ -36,9 +36,10 @@
 * @CookieValue
 * @CrossOriginCore 
 
-**Spring JPA**
+**Spring JPA / Hybernate**
 
 **Spring Boot Testing**
 
 **Kafka**
 
+**Jackson / Json**
